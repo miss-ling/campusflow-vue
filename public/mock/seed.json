@@ -1,0 +1,240 @@
+{
+  "meta": {
+    "version": 1,
+    "generatedAt": "2026-12-23T08:00:00.000Z",
+    "source": "CampusFlow 静态演示数据"
+  },
+  "profile": {
+    "name": "林同学",
+    "role": "项目负责人",
+    "className": "Web 编程技术 · 22 级软件工程 1 班"
+  },
+  "projects": [
+    {
+      "id": "p-web",
+      "name": "Web 课程设计",
+      "code": "WEB",
+      "color": "#2f7d5a",
+      "softColor": "#dceee4",
+      "description": "期末项目从需求、实现到答辩的完整推进。"
+    },
+    {
+      "id": "p-market",
+      "name": "校园集市原型",
+      "code": "MKT",
+      "color": "#d76548",
+      "softColor": "#f8e4dd",
+      "description": "围绕闲置交换与信用评价的产品概念验证。"
+    },
+    {
+      "id": "p-class",
+      "name": "班级事务",
+      "code": "CLS",
+      "color": "#b7801d",
+      "softColor": "#f7ebcf",
+      "description": "材料提交、活动预约与日常提醒。"
+    },
+    {
+      "id": "p-growth",
+      "name": "个人成长",
+      "code": "ME",
+      "color": "#446a8f",
+      "softColor": "#e0e9f2",
+      "description": "学习复盘、英语训练与阅读计划。"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t-1001",
+      "title": "完成课程设计报告初稿",
+      "description": "汇总需求分析、系统设计、实现说明与测试记录，检查图表编号和参考文献格式。",
+      "projectId": "p-web",
+      "status": "doing",
+      "priority": "high",
+      "dueDate": "2026-12-24",
+      "estimate": 3,
+      "tags": ["报告", "答辩"],
+      "subtasks": [
+        { "id": "s-1", "text": "补齐架构图与接口表", "done": true },
+        { "id": "s-2", "text": "整理测试用例结果", "done": false }
+      ],
+      "createdAt": "2026-12-18T09:10:00.000Z",
+      "updatedAt": "2026-12-23T02:30:00.000Z"
+    },
+    {
+      "id": "t-1002",
+      "title": "实现任务筛选与表单校验",
+      "description": "完成任务状态、优先级、项目三个筛选维度，并覆盖必填项与日期校验。",
+      "projectId": "p-web",
+      "status": "done",
+      "priority": "high",
+      "dueDate": "2026-12-22",
+      "estimate": 4,
+      "tags": ["Vue", "表单"],
+      "subtasks": [
+        { "id": "s-3", "text": "筛选条件组合", "done": true },
+        { "id": "s-4", "text": "错误提示与焦点回退", "done": true }
+      ],
+      "createdAt": "2026-12-16T03:00:00.000Z",
+      "updatedAt": "2026-12-22T13:20:00.000Z"
+    },
+    {
+      "id": "t-1003",
+      "title": "准备项目答辩演示",
+      "description": "按“问题、方案、演示、测试、反思”的顺序排练 8 分钟汇报。",
+      "projectId": "p-web",
+      "status": "todo",
+      "priority": "medium",
+      "dueDate": "2026-12-26",
+      "estimate": 2,
+      "tags": ["PPT", "答辩"],
+      "subtasks": [],
+      "createdAt": "2026-12-21T07:40:00.000Z",
+      "updatedAt": "2026-12-21T07:40:00.000Z"
+    },
+    {
+      "id": "t-1004",
+      "title": "整理接口文档与测试用例",
+      "description": "核对请求地址、方法、参数和返回结构，补充边界输入与刷新持久化测试。",
+      "projectId": "p-web",
+      "status": "doing",
+      "priority": "medium",
+      "dueDate": "2026-12-25",
+      "estimate": 2,
+      "tags": ["接口", "测试"],
+      "subtasks": [
+        { "id": "s-5", "text": "接口表定稿", "done": true }
+      ],
+      "createdAt": "2026-12-19T11:15:00.000Z",
+      "updatedAt": "2026-12-23T01:05:00.000Z"
+    },
+    {
+      "id": "t-1005",
+      "title": "完成用户访谈纪要",
+      "description": "整理 6 位同学对任务提醒、截止日期和项目分组的使用反馈。",
+      "projectId": "p-market",
+      "status": "done",
+      "priority": "low",
+      "dueDate": "2026-12-20",
+      "estimate": 1.5,
+      "tags": ["调研"],
+      "subtasks": [],
+      "createdAt": "2026-12-17T08:00:00.000Z",
+      "updatedAt": "2026-12-20T10:45:00.000Z"
+    },
+    {
+      "id": "t-1006",
+      "title": "设计校园集市原型",
+      "description": "完成首页、商品详情和发布表单的高保真交互原型，明确空状态。",
+      "projectId": "p-market",
+      "status": "doing",
+      "priority": "high",
+      "dueDate": "2026-12-27",
+      "estimate": 5,
+      "tags": ["原型", "产品"],
+      "subtasks": [],
+      "createdAt": "2026-12-20T06:20:00.000Z",
+      "updatedAt": "2026-12-22T09:00:00.000Z"
+    },
+    {
+      "id": "t-1007",
+      "title": "预约图书馆研讨间",
+      "description": "为周五晚的小组讨论预约 4 人研讨间，并同步给组员。",
+      "projectId": "p-class",
+      "status": "todo",
+      "priority": "medium",
+      "dueDate": "2026-12-23",
+      "estimate": 0.5,
+      "tags": ["小组"],
+      "subtasks": [],
+      "createdAt": "2026-12-22T04:30:00.000Z",
+      "updatedAt": "2026-12-22T04:30:00.000Z"
+    },
+    {
+      "id": "t-1008",
+      "title": "提交奖学金申请材料",
+      "description": "核对成绩单、获奖证明和申请书签字页，生成最终 PDF。",
+      "projectId": "p-class",
+      "status": "todo",
+      "priority": "high",
+      "dueDate": "2026-12-24",
+      "estimate": 1.5,
+      "tags": ["材料"],
+      "subtasks": [],
+      "createdAt": "2026-12-21T02:10:00.000Z",
+      "updatedAt": "2026-12-21T02:10:00.000Z"
+    },
+    {
+      "id": "t-1009",
+      "title": "每周英语听力训练",
+      "description": "完成两篇六级听力精听，整理 15 个生词和 3 个长难句。",
+      "projectId": "p-growth",
+      "status": "doing",
+      "priority": "low",
+      "dueDate": "2026-12-23",
+      "estimate": 1,
+      "tags": ["英语"],
+      "subtasks": [],
+      "createdAt": "2026-12-21T12:00:00.000Z",
+      "updatedAt": "2026-12-23T00:15:00.000Z"
+    },
+    {
+      "id": "t-1010",
+      "title": "复盘本周学习计划",
+      "description": "统计计划完成率，记录拖延原因并安排下一周最重要的三件事。",
+      "projectId": "p-growth",
+      "status": "done",
+      "priority": "low",
+      "dueDate": "2026-12-21",
+      "estimate": 0.5,
+      "tags": ["复盘"],
+      "subtasks": [],
+      "createdAt": "2026-12-20T13:10:00.000Z",
+      "updatedAt": "2026-12-21T14:40:00.000Z"
+    },
+    {
+      "id": "t-1011",
+      "title": "修正移动端导航样式",
+      "description": "修复 375px 宽度下侧栏遮罩层阻止页面滚动的问题，检查按钮触控面积。",
+      "projectId": "p-web",
+      "status": "todo",
+      "priority": "high",
+      "dueDate": "2026-12-23",
+      "estimate": 1,
+      "tags": ["响应式", "CSS"],
+      "subtasks": [
+        { "id": "s-6", "text": "检查 375px 与 768px", "done": false }
+      ],
+      "createdAt": "2026-12-22T01:20:00.000Z",
+      "updatedAt": "2026-12-22T01:20:00.000Z"
+    },
+    {
+      "id": "t-1012",
+      "title": "备份源码与演示视频",
+      "description": "清理 node_modules 后压缩源码，导出 1080P 演示视频并检查压缩包可解压。",
+      "projectId": "p-web",
+      "status": "todo",
+      "priority": "medium",
+      "dueDate": "2026-12-28",
+      "estimate": 1,
+      "tags": ["交付"],
+      "subtasks": [],
+      "createdAt": "2026-12-22T10:00:00.000Z",
+      "updatedAt": "2026-12-22T10:00:00.000Z"
+    },
+    {
+      "id": "t-1013",
+      "title": "更新项目燃尽图",
+      "description": "根据已完成任务点数更新 12 月冲刺燃尽图，并标注剩余风险。",
+      "projectId": "p-web",
+      "status": "doing",
+      "priority": "low",
+      "dueDate": "2026-12-21",
+      "estimate": 0.5,
+      "tags": ["项目跟踪"],
+      "subtasks": [],
+      "createdAt": "2026-12-18T02:00:00.000Z",
+      "updatedAt": "2026-12-21T03:00:00.000Z"
+    }
+  ]
+}
